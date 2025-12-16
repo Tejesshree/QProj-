@@ -1,0 +1,12 @@
+{
+  "circuit_name": "CNOT from |01> (q0->q1)",
+  "qubits": [{"id":"q0","index":0},{"id":"q1","index":1}],
+  "classical_registers": [{"id":"r0","index":0},{"id":"r1","index":1}],
+  "components": [
+    {"id":"x0","type":"Pauli-X","qubit_targets":["q0"],"parameters":{}},
+    {"id":"cx","type":"Controlled-NOT","qubit_targets":["q0","q1"],"control_qubit":"q0","target_qubit":"q1","parameters":{}},
+    {"id":"m0","type":"Measurement","qubit_targets":["q0"],"classical_output_register":"r0"},
+    {"id":"m1","type":"Measurement","qubit_targets":["q1"],"classical_output_register":"r1"}
+  ],
+  "connections":[]
+}

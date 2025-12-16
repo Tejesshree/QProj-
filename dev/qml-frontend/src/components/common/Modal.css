@@ -1,0 +1,88 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    backdrop-filter: blur(4px);
+  }
+  
+  .modal-box {
+    background: #111;
+    padding: 20px;
+    /* Let modal size to content but limit its overall footprint */
+    width: min(95%, 1200px);
+    max-width: 1200px;
+    height: auto;
+    max-height: 90vh;
+    border-radius: 10px;
+    overflow: auto; /* allow scrolling when content exceeds max-height */
+    border: 1px solid #333;
+    box-sizing: border-box;
+  }
+  
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .modal-header h2 {
+    margin: 0;
+    color: #3ccfff;
+  }
+  
+  .modal-close {
+    background: none;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  /* Ensure modal content centers children and images don't forcibly stretch */
+  .modal-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .modal-content img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    border: 1px solid #222;
+    margin-top: 10px;
+  }
+
+/* Ensure modal content uses column layout and centers children horizontally.
+   This selector is intentionally specific to override any other rules. */
+.modal-box > .modal-content {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 16px;
+  overflow: auto;
+}
+
+/* Modal body - ensure it scrolls properly on tall content */
+.modal-body {
+  overflow: auto;
+  max-height: calc(90vh - 120px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 12px;
+}
+  

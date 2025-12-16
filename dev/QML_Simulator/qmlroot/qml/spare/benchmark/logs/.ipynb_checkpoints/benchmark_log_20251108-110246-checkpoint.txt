@@ -1,0 +1,15 @@
+
+▶ Running [XOR] (zz_feature_map, real_amp_ansatz, L=1) ...
+  Epoch 00 | Loss=0.1540
+  Epoch 05 | Loss=0.0672
+  Epoch 10 | Loss=0.0379
+  Epoch 15 | Loss=0.0245
+  Epoch 19 | Loss=0.0158
+  ✅ Done | Acc=1.000, F1=1.000, Time=0.50s
+
+▶ Running [XOR] (zz_feature_map, real_amp_ansatz, L=2) ...
+  Epoch 00 | Loss=0.2153
+  Epoch 05 | Loss=0.1849
+  Epoch 10 | Loss=0.0825
+  Epoch 15 | Loss=0.0619
+  Epoch 19 | Loss=0.0427

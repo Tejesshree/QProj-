@@ -1,0 +1,450 @@
+=== TRAINING SESSION START ===
+Timestamp: 20251107_214623
+Feature Map: zz_feature_map
+Ansatz: real_amp_ansatz
+Layers: 2
+Learning rate: 0.1, Eps: 0.01
+
+
+===== EPOCH 0 =====
+Loss = 0.353355
+Preds P(1): [0.1, 0.083, 0.782, 0.718]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.890373961368618}) -> [q0]
+    13: RY({'theta': 1.2535711808484562}) -> [q1]
+    14: RY({'theta': 3.140758828553997}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.7588690290034934}) -> [q0]
+    18: RY({'theta': -0.8730086752989918}) -> [q1]
+    19: RY({'theta': 1.5069653857433378}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.794120
+RY_L0_Q1            : 1.211708
+RY_L0_Q2            : 3.203641
+RY_L1_Q0            : -1.732093
+RY_L1_Q1            : -0.832172
+RY_L1_Q2            : 1.496370
+
+===== EPOCH 1 =====
+Loss = 0.343940
+Preds P(1): [0.123, 0.09, 0.728, 0.677]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.794119612613735}) -> [q0]
+    13: RY({'theta': 1.2117084546369083}) -> [q1]
+    14: RY({'theta': 3.2036405366991385}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.7320934304774924}) -> [q0]
+    18: RY({'theta': -0.8321723410704762}) -> [q1]
+    19: RY({'theta': 1.4963700640880644}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.796828
+RY_L0_Q1            : 1.189385
+RY_L0_Q2            : 3.122497
+RY_L1_Q0            : -1.741445
+RY_L1_Q1            : -0.853696
+RY_L1_Q2            : 1.549343
+
+===== EPOCH 2 =====
+Loss = 0.346066
+Preds P(1): [0.119, 0.099, 0.76, 0.707]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.796828047672329}) -> [q0]
+    13: RY({'theta': 1.189385323075629}) -> [q1]
+    14: RY({'theta': 3.1224971574877127}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.7414453992427512}) -> [q0]
+    18: RY({'theta': -0.8536955782988698}) -> [q1]
+    19: RY({'theta': 1.549343096085745}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.830251
+RY_L0_Q1            : 1.168757
+RY_L0_Q2            : 3.160545
+RY_L1_Q0            : -1.813964
+RY_L1_Q1            : -0.815001
+RY_L1_Q2            : 1.560546
+
+===== EPOCH 3 =====
+Loss = 0.336610
+Preds P(1): [0.14, 0.11, 0.722, 0.677]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.8302507561836814}) -> [q0]
+    13: RY({'theta': 1.1687573476117619}) -> [q1]
+    14: RY({'theta': 3.1605451864336356}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.813963986355178}) -> [q0]
+    18: RY({'theta': -0.8150014350035817}) -> [q1]
+    19: RY({'theta': 1.5605463851177275}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.890986
+RY_L0_Q1            : 1.154914
+RY_L0_Q2            : 3.170119
+RY_L1_Q0            : -1.795147
+RY_L1_Q1            : -0.826873
+RY_L1_Q2            : 1.690309
+
+===== EPOCH 4 =====
+Loss = 0.325510
+Preds P(1): [0.114, 0.112, 0.732, 0.655]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.8909855050240134}) -> [q0]
+    13: RY({'theta': 1.1549135728162296}) -> [q1]
+    14: RY({'theta': 3.170118884477459}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.7951467999995872}) -> [q0]
+    18: RY({'theta': -0.826873488149944}) -> [q1]
+    19: RY({'theta': 1.6903092730724394}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.876667
+RY_L0_Q1            : 1.195928
+RY_L0_Q2            : 3.164185
+RY_L1_Q0            : -1.795024
+RY_L1_Q1            : -0.848258
+RY_L1_Q2            : 1.679867
+
+===== EPOCH 5 =====
+Loss = 0.324999
+Preds P(1): [0.108, 0.102, 0.762, 0.651]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.876667277256069}) -> [q0]
+    13: RY({'theta': 1.195927528886176}) -> [q1]
+    14: RY({'theta': 3.164184646043621}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.7950240144313498}) -> [q0]
+    18: RY({'theta': -0.8482584426024586}) -> [q1]
+    19: RY({'theta': 1.679866539307791}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.887407
+RY_L0_Q1            : 1.265628
+RY_L0_Q2            : 3.174934
+RY_L1_Q0            : -1.805832
+RY_L1_Q1            : -0.819214
+RY_L1_Q2            : 1.663643
+
+===== EPOCH 6 =====
+Loss = 0.338888
+Preds P(1): [0.127, 0.103, 0.758, 0.689]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.887406842151699}) -> [q0]
+    13: RY({'theta': 1.2656280083936222}) -> [q1]
+    14: RY({'theta': 3.174933747682415}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.8058315286220237}) -> [q0]
+    18: RY({'theta': -0.8192142912963063}) -> [q1]
+    19: RY({'theta': 1.6636433470928251}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.904325
+RY_L0_Q1            : 1.233662
+RY_L0_Q2            : 3.215247
+RY_L1_Q0            : -1.813090
+RY_L1_Q1            : -0.845188
+RY_L1_Q2            : 1.686328
+
+===== EPOCH 7 =====
+Loss = 0.330210
+Preds P(1): [0.141, 0.102, 0.762, 0.661]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.904325024524746}) -> [q0]
+    13: RY({'theta': 1.2336620374005802}) -> [q1]
+    14: RY({'theta': 3.2152467531298026}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.8130901822627707}) -> [q0]
+    18: RY({'theta': -0.8451876113036305}) -> [q1]
+    19: RY({'theta': 1.6863276828014433}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.941947
+RY_L0_Q1            : 1.274066
+RY_L0_Q2            : 3.202329
+RY_L1_Q0            : -1.885282
+RY_L1_Q1            : -0.953523
+RY_L1_Q2            : 1.659984
+
+===== EPOCH 8 =====
+Loss = 0.306821
+Preds P(1): [0.114, 0.115, 0.755, 0.609]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.9419474763069724}) -> [q0]
+    13: RY({'theta': 1.2740656419080265}) -> [q1]
+    14: RY({'theta': 3.20232923451408}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.8852821359218284}) -> [q0]
+    18: RY({'theta': -0.9535226294615895}) -> [q1]
+    19: RY({'theta': 1.6599836219036161}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.963990
+RY_L0_Q1            : 1.344106
+RY_L0_Q2            : 3.255610
+RY_L1_Q0            : -1.993972
+RY_L1_Q1            : -0.896709
+RY_L1_Q2            : 1.671555
+
+===== EPOCH 9 =====
+Loss = 0.306303
+Preds P(1): [0.166, 0.133, 0.736, 0.613]
+
+--- FEATURE MAP CIRCUIT ---
+[Circuit] name=ZZ_FeatureMap+RealAmplitude_Ansatz
+  qubits: ['q0', 'q1', 'q2']
+  classical: ['c0', 'c1', 'c2']
+  total ops: 25
+  preview ops:
+    0: Hadamard -> [q0]
+    1: Hadamard -> [q1]
+    2: Hadamard -> [q2]
+    3: RZ({'theta': np.float64(0.3141592653589793)}) -> [q0]
+    4: RZ({'theta': np.float64(1.2566370614359172)}) -> [q1]
+    5: RZ({'theta': np.float64(2.199114857512855)}) -> [q2]
+    6: Controlled-NOT -> [q0,q1]
+    7: RZ({'theta': np.float64(0.25132741228718347)}) -> [q1]
+    8: Controlled-NOT -> [q0,q1]
+    9: Controlled-NOT -> [q1,q2]
+    10: RZ({'theta': np.float64(1.759291886010284)}) -> [q2]
+    11: Controlled-NOT -> [q1,q2]
+    12: RY({'theta': 2.9639904660378074}) -> [q0]
+    13: RY({'theta': 1.3441058678906925}) -> [q1]
+    14: RY({'theta': 3.2556098264788016}) -> [q2]
+    15: Controlled-NOT -> [q0,q1]
+    16: Controlled-NOT -> [q1,q2]
+    17: RY({'theta': -1.9939723977626487}) -> [q0]
+    18: RY({'theta': -0.8967086741545827}) -> [q1]
+    19: RY({'theta': 1.6715552676403105}) -> [q2]
+    20: Controlled-NOT -> [q0,q1]
+    21: Controlled-NOT -> [q1,q2]
+    22: Measurement -> [q0]
+    23: Measurement -> [q1]
+    24: Measurement -> [q2]
+
+--- ANSATZ PARAMETERS ---
+RY_L0_Q0            : 2.937387
+RY_L0_Q1            : 1.296004
+RY_L0_Q2            : 3.273378
+RY_L1_Q0            : -2.033286
+RY_L1_Q1            : -0.930972
+RY_L1_Q2            : 1.745194
+
+=== TRAINING COMPLETE ===
+Final Loss History: [0.3534, 0.3439, 0.3461, 0.3366, 0.3255, 0.325, 0.3389, 0.3302, 0.3068, 0.3063]

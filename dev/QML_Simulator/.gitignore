@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Environment
+.qmlenv/
+
+# OS junk
+.DS_Store
+
+# Editor/IDE settings
+.vscode/
+.idea/

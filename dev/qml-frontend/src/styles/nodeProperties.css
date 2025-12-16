@@ -1,0 +1,57 @@
+.node-properties {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .node-properties h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+  }
+  
+  .props-container {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .props-field {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .props-field label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #cce7ff;
+  }
+  
+  .props-field input,
+  .props-field select {
+    padding: 8px 10px;
+    background-color: #111;
+    border: 1px solid #2ecbff;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+  
+  .props-field input:focus,
+  .props-field select:focus {
+    border-color: #55d9ff;
+    box-shadow: 0 0 6px #37d4ff;
+  }
+  
+  .props-group-title {
+    font-size: 15px;
+    color: #9ddfff;
+    margin-bottom: 6px;
+    border-left: 3px solid #2ecbff;
+    padding-left: 8px;
+    font-weight: 600;
+  }
+  

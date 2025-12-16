@@ -1,0 +1,28 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+numpy
+matplotlib
+
+# MongoDB
+pymongo
+motor
+
+# Async utilities
+python-dotenv
+
+# Observability (optional, for production)
+prometheus-client
+python-json-logger
+
+# Authentication
+PyJWT
+bcrypt
+python-multipart
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+

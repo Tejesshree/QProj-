@@ -1,0 +1,21 @@
+{
+    "dataset": {
+        "path": "/home/janani/datasets/UNSW-NB15/UNSW-NB15.csv",
+        "n_rows": 200,
+        "n_features": 5,
+        "test_split": 0.3
+    },
+
+    "qml_model": {
+        "feature_map": "zz_feature_map",
+        "ansatz": "real_amp_ansatz",
+        "layers": 3
+    },
+
+    "optimizer": {
+        "type": "spsa",
+        "epochs": 40,
+        "lr": 0.15,
+        "epsilon": 0.05
+    }
+}

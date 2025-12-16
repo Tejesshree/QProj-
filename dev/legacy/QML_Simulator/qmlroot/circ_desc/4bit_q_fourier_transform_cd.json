@@ -1,0 +1,60 @@
+{
+    "circuit_name": "4-Qubit Quantum Fourier Transform",
+    "qubits": [
+      { "id": "q0", "index": 0 },
+      { "id": "q1", "index": 1 },
+      { "id": "q2", "index": 2 },
+      { "id": "q3", "index": 3 }
+    ],
+    "classical_registers": [
+      { "id": "r0", "index": 0 },
+      { "id": "r1", "index": 1 },
+      { "id": "r2", "index": 2 },
+      { "id": "r3", "index": 3 }
+    ],
+    "components": [
+      { "id": "h0", "type": "Hadamard", "qubit_targets": ["q0"], "parameters": {} },
+      { "id": "cr1_0", "type": "Controlled-RZ", "qubit_targets": ["q1", "q0"], "control_qubit": ["q1"], "target_qubit": ["q0"], "parameters": { "phi": 1.5708 } }, 
+      { "id": "cr2_0", "type": "Controlled-RZ", "qubit_targets": ["q2", "q0"], "control_qubit": ["q2"], "target_qubit": ["q0"], "parameters": { "phi": 0.785398 } },
+      { "id": "cr3_0", "type": "Controlled-RZ", "qubit_targets": ["q3", "q0"], "control_qubit": ["q3"], "target_qubit": ["q0"], "parameters": { "phi": 0.392699 } },
+  
+      { "id": "h1", "type": "Hadamard", "qubit_targets": ["q1"], "parameters": {} },
+      { "id": "cr2_1", "type": "Controlled-RZ", "qubit_targets": ["q2", "q1"], "control_qubit": ["q2"], "target_qubit": ["q1"], "parameters": { "phi": 1.5708 } },
+      { "id": "cr3_1", "type": "Controlled-RZ", "qubit_targets": ["q3", "q1"], "control_qubit": ["q3"], "target_qubit": ["q1"], "parameters": { "phi": 0.785398 } },
+  
+      { "id": "h2", "type": "Hadamard", "qubit_targets": ["q2"], "parameters": {} },
+      { "id": "cr3_2", "type": "Controlled-RZ", "qubit_targets": ["q3", "q2"], "control_qubit": ["q3"], "target_qubit": ["q2"], "parameters": { "phi": 1.5708 } },
+  
+      { "id": "h3", "type": "Hadamard", "qubit_targets": ["q3"], "parameters": {} },
+  
+      { "id": "swap03", "type": "SWAP", "qubit_targets": ["q0", "q3"], "parameters": {} },
+      { "id": "swap12", "type": "SWAP", "qubit_targets": ["q1", "q2"], "parameters": {} },
+  
+      { "id": "m0", "type": "Measurement", "qubit_targets": ["q0"], "classical_output_register": ["r0"] },
+      { "id": "m1", "type": "Measurement", "qubit_targets": ["q1"], "classical_output_register": ["r1"] },
+      { "id": "m2", "type": "Measurement", "qubit_targets": ["q2"], "classical_output_register": ["r2"] },
+      { "id": "m3", "type": "Measurement", "qubit_targets": ["q3"], "classical_output_register": ["r3"] }
+    ],
+    "connections": [
+      { "source": "h0", "source_port": "out", "target": "cr1_0", "target_port": "in" },
+      { "source": "cr1_0", "source_port": "out", "target": "cr2_0", "target_port": "in" },
+      { "source": "cr2_0", "source_port": "out", "target": "cr3_0", "target_port": "in" },
+  
+      { "source": "cr3_0", "source_port": "out", "target": "h1", "target_port": "in" },
+      { "source": "h1", "source_port": "out", "target": "cr2_1", "target_port": "in" },
+      { "source": "cr2_1", "source_port": "out", "target": "cr3_1", "target_port": "in" },
+  
+      { "source": "cr3_1", "source_port": "out", "target": "h2", "target_port": "in" },
+      { "source": "h2", "source_port": "out", "target": "cr3_2", "target_port": "in" },
+  
+      { "source": "cr3_2", "source_port": "out", "target": "h3", "target_port": "in" },
+  
+      { "source": "h3", "source_port": "out", "target": "swap03", "target_port": "in" },
+      { "source": "swap03", "source_port": "out", "target": "swap12", "target_port": "in" },
+  
+      { "source": "swap12", "source_port": "out", "target": "m0", "target_port": "in" },
+      { "source": "swap12", "source_port": "out", "target": "m1", "target_port": "in" },
+      { "source": "swap12", "source_port": "out", "target": "m2", "target_port": "in" },
+      { "source": "swap12", "source_port": "out", "target": "m3", "target_port": "in" }
+    ]
+  }

@@ -1,0 +1,2 @@
+circuit,n,amplitudes,state_KB,state_bytes,avg_time_s,std_time_s,rss_after_MB,avg_RSS_MB,peak_RSS_MB,total_gates,gate_Hadamard_avg_s,gate_Controlled_NOT_avg_s,gate_Measurement_avg_s
+qmlroot.circ_obj.10-qubit_ghz_state_generator,10,1024,16.0,16384,0.043559,0.001618,97.5,97.48,97.5,21,0.001177,0.003516,0.00091

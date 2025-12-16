@@ -1,0 +1,20 @@
+{
+    "circuit_name": "Bell State Creator",
+    "qubits": [
+        { "id": "q0", "index": 0 },
+        { "id": "q1", "index": 1 } 
+    ],  
+    "classical_registers": [
+        { "id": "r0", "index": 0}, 
+        { "id": "r1", "index": 1}
+    ],  
+    "components": [
+        { "id": "c1", "type": "Hadamard", "qubit_targets": ["q0"], "parameters": {} },
+        { "id": "c2", "type": "Controlled-NOT", "qubit_targets": ["q0", "q1"], "control_qubit": ["q0"], "target_qubit": ["q1"], "parameters": {} },
+        { "id": "c3", "type": "Measurement", "qubit_targets": ["q0", "q1"], "classical_output_register": ["r0"] }
+    ],  
+    "connections": [
+        { "source": "c1", "source_port": "out", "target": "c2", "target_port": "in" },
+        { "source": "c2", "source_port": "out", "target": "c3", "target_port": "in" }
+    ]   
+}

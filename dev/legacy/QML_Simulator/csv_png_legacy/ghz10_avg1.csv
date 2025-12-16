@@ -1,0 +1,2 @@
+circuit,n,amplitudes,state_KB,state_bytes,avg_time_s,std_time_s,rss_after_MB,avg_RSS_MB,peak_RSS_MB,total_gates,gate_Hadamard_avg_s,gate_Controlled_NOT_avg_s,gate_Measurement_avg_s
+GHZ,10,1024,16.0,16384,0.044287,0.002426,90.54,90.52,90.54,11,0.001601,0.004329,0.0032

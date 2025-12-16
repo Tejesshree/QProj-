@@ -1,0 +1,46 @@
+{
+    "circuit_name": "Universal Gate Test",
+    "qubits": [
+        { "id": "q0", "index": 0 },
+        { "id": "q1", "index": 1 },
+        { "id": "q2", "index": 2 }
+    ],
+    "classical_registers": [
+        { "id": "r0", "index": 0 },
+        { "id": "r1", "index": 1 },
+        { "id": "r2", "index": 2 }
+    ],
+    "components": [
+        { "id": "c1", "type": "Hadamard", "qubit_targets": ["q0"], "parameters": {} },
+        { "id": "c2", "type": "Pauli-X", "qubit_targets": ["q1"], "parameters": {} },
+        { "id": "c3", "type": "Pauli-Y", "qubit_targets": ["q2"], "parameters": {} },
+        { "id": "c4", "type": "Pauli-Z", "qubit_targets": ["q0"], "parameters": {} },
+        { "id": "c5", "type": "S", "qubit_targets": ["q1"], "parameters": {} },
+        { "id": "c6", "type": "T", "qubit_targets": ["q2"], "parameters": {} },
+        { "id": "c7", "type": "RX", "qubit_targets": ["q0"], "parameters": { "theta": 1.5708 } },
+        { "id": "c8", "type": "RY", "qubit_targets": ["q1"], "parameters": { "theta": 1.5708 } },
+        { "id": "c9", "type": "RZ", "qubit_targets": ["q2"], "parameters": { "theta": 3.1416 } },
+        { "id": "c10", "type": "Controlled-NOT", "qubit_targets": ["q0", "q1"], "control_qubit": ["q0"], "target_qubit": ["q1"], "parameters": {} },
+        { "id": "c11", "type": "Controlled-Z", "qubit_targets": ["q1", "q2"], "control_qubit": ["q1"], "target_qubit": ["q2"], "parameters": {} },
+        { "id": "c12", "type": "SWAP", "qubit_targets": ["q0", "q2"], "parameters": {} },
+        { "id": "c13", "type": "Measurement", "qubit_targets": ["q0"], "classical_output_register": ["r0"] },
+        { "id": "c14", "type": "Measurement", "qubit_targets": ["q1"], "classical_output_register": ["r1"] },
+        { "id": "c15", "type": "Measurement", "qubit_targets": ["q2"], "classical_output_register": ["r2"] }
+    ],
+    "connections": [
+        { "source": "c1", "source_port": "out", "target": "c2", "target_port": "in" },
+        { "source": "c2", "source_port": "out", "target": "c3", "target_port": "in" },
+        { "source": "c3", "source_port": "out", "target": "c4", "target_port": "in" },
+        { "source": "c4", "source_port": "out", "target": "c5", "target_port": "in" },
+        { "source": "c5", "source_port": "out", "target": "c6", "target_port": "in" },
+        { "source": "c6", "source_port": "out", "target": "c7", "target_port": "in" },
+        { "source": "c7", "source_port": "out", "target": "c8", "target_port": "in" },
+        { "source": "c8", "source_port": "out", "target": "c9", "target_port": "in" },
+        { "source": "c9", "source_port": "out", "target": "c10", "target_port": "in" },
+        { "source": "c10", "source_port": "out", "target": "c11", "target_port": "in" },
+        { "source": "c11", "source_port": "out", "target": "c12", "target_port": "in" },
+        { "source": "c12", "source_port": "out", "target": "c13", "target_port": "in" },
+        { "source": "c12", "source_port": "out", "target": "c14", "target_port": "in" },
+        { "source": "c12", "source_port": "out", "target": "c15", "target_port": "in" }
+    ]
+}

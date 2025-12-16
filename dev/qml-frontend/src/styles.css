@@ -1,0 +1,132 @@
+/* Force column layout with header on top */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+/* Content wrapper: 3-column row layout */
+.content-wrapper {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+  /* LEFT PANEL */
+  .left-panel {
+    width: 220px !important;
+    min-width: 220px !important;
+    max-width: 220px !important;
+  
+    background: #111;
+    color: white;
+    padding: 15px;
+    border-right: 1px solid #444;
+    box-sizing: border-box;
+  }
+  
+  /* CENTER CANVAS */
+  .canvas-area {
+    flex-grow: 1 !important;
+    flex-shrink: 1 !important;
+    flex-basis: auto !important;
+  
+    width: calc(100vw - 595px) !important; /* Left 220 + Right 375 */
+    height: 100% !important;
+    min-width: 600px !important;
+  
+    position: relative;
+  }
+  
+  /* RIGHT PANEL */
+  .right-panel {
+    width: 375px;              /* Reduced by 25% from 500px */
+    padding: 10px 15px;
+    background: #0d0d0d;
+    border-left: 1px solid #222;
+    color: white;
+  
+    overflow-y: auto;          /* allow vertical scroll if needed */
+    overflow-x: hidden !important;   /* ❗ REMOVE HORIZONTAL SCROLLBAR */
+    box-sizing: border-box;    /* prevents internal overflow */
+  }
+  
+  
+  /* Palette items */
+  .palette-item {
+    background: #333;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+
+  .rf-node {
+    pointer-events: auto !important;
+  }
+  
+  .react-flow__node {
+    pointer-events: auto !important;
+  }
+  
+  /* DEBUG */
+
+  
+  .canvas-area * {
+    pointer-events: auto !important;
+  }
+  
+  .app-container * {
+    pointer-events: auto !important;
+  }
+
+  .app-container, .left-panel, .canvas-area, .right-panel {
+    position: relative !important;
+    z-index: 1 !important;
+  }
+  
+  .react-flow {
+    position: relative !important;
+    z-index: 10 !important;
+  }
+  
+  .rf-node {
+    z-index: 20 !important;
+  }
+  
+
+  /* Layout container: left, center, right */
+
+
+  /* CENTER WRAPPER: holds canvas only */
+  .center-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: #111;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* BEAUTIFUL HEADER - FULL WIDTH */
+  .quantora-header {
+    width: 100%;
+    height: 52px;
+    background: linear-gradient(90deg, #5a189a, #7b2cbf, #9d4edd);
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+    z-index: 50;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    flex-shrink: 0;
+  }

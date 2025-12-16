@@ -1,0 +1,17 @@
+{
+  "circuit_name": "H Gate Demo",
+  "qubits": [
+    { "id": "q0", "index": 0 },
+    { "id": "q1", "index": 1 }
+  ],
+  "classical_registers": [
+    { "id": "r0", "index": 0 },
+    { "id": "r1", "index": 1 }
+  ],
+  "components": [
+    { "id": "c1", "type": "Hadamard", "qubit_targets": ["q0"], "parameters": {} },
+    { "id": "m0", "type": "Measurement", "qubit_targets": ["q0"], "classical_output_register": "r0" },
+    { "id": "m1", "type": "Measurement", "qubit_targets": ["q1"], "classical_output_register": "r1" }
+  ],
+  "connections": []
+}

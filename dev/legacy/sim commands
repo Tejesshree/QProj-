@@ -1,0 +1,37 @@
+10 ghz module
+MPLBACKEND=Agg python -m qmlroot.simulator.driver qmlroot.circ_obj.10-qubit_ghz_state_generator
+
+10 ghz factory
+MPLBACKEND=Agg python -m qmlroot.benchmark.scaling_bench \
+  --factory qmlroot.circ_obj.ghz_n_generator:make_ghz \
+  --circuit-name GHZ --n-min 10 --n-max 10 --iters 1 --shots 2000 \
+  --csv ghz10_single.csv
+  
+10 ghz avg
+MPLBACKEND=Agg python -m qmlroot.benchmark.scaling_bench \
+  --factory qmlroot.circ_obj.ghz_n_generator:make_ghz \
+  --circuit-name GHZ --n-min 10 --n-max 10 --iters 5 --shots 2000 \
+  --csv ghz10_avg.csv
+  
+3-12 ghz 
+MPLBACKEND=Agg python -m qmlroot.benchmark.scaling_bench \
+  --factory qmlroot.circ_obj.ghz_n_generator:make_ghz \
+  --circuit-name GHZ --n-min 3 --n-max 12 --iters 5 --shots 2000 \
+  --csv ghz_3to12.csv
+  
+10 w
+MPLBACKEND=Agg python -m qmlroot.benchmark.scaling_bench \
+  --factory qmlroot.circ_obj.w_state_n_generator:make_w \
+  --circuit-name W --n-min 10 --n-max 10 --iters 5 --shots 2000 \
+  --csv w10_avg.csv
+  
+  
+3-12 W
+MPLBACKEND=Agg python -m qmlroot.benchmark.scaling_bench \
+  --factory qmlroot.circ_obj.w_state_n_generator:make_w \
+  --circuit-name W --n-min 3 --n-max 12 --iters 5 --shots 2000 \
+  --csv w_3to12.csv
+  
+  
+  
+

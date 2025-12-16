@@ -1,0 +1,283 @@
+{
+    "circuit_name": "Scaling Benchmark 9Q",
+    "qubits": [
+        {
+            "id": "q0",
+            "index": 0
+        },
+        {
+            "id": "q1",
+            "index": 1
+        },
+        {
+            "id": "q2",
+            "index": 2
+        },
+        {
+            "id": "q3",
+            "index": 3
+        },
+        {
+            "id": "q4",
+            "index": 4
+        },
+        {
+            "id": "q5",
+            "index": 5
+        },
+        {
+            "id": "q6",
+            "index": 6
+        },
+        {
+            "id": "q7",
+            "index": 7
+        },
+        {
+            "id": "q8",
+            "index": 8
+        }
+    ],
+    "classical_registers": [
+        {
+            "id": "r0",
+            "index": 0
+        },
+        {
+            "id": "r1",
+            "index": 1
+        },
+        {
+            "id": "r2",
+            "index": 2
+        },
+        {
+            "id": "r3",
+            "index": 3
+        },
+        {
+            "id": "r4",
+            "index": 4
+        },
+        {
+            "id": "r5",
+            "index": 5
+        },
+        {
+            "id": "r6",
+            "index": 6
+        },
+        {
+            "id": "r7",
+            "index": 7
+        },
+        {
+            "id": "r8",
+            "index": 8
+        }
+    ],
+    "components": [
+        {
+            "id": "h0",
+            "type": "Hadamard",
+            "qubit_targets": [
+                "q0"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx01",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q0",
+                "q1"
+            ],
+            "control_qubit": [
+                "q0"
+            ],
+            "target_qubit": [
+                "q1"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx12",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q1",
+                "q2"
+            ],
+            "control_qubit": [
+                "q1"
+            ],
+            "target_qubit": [
+                "q2"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx23",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q2",
+                "q3"
+            ],
+            "control_qubit": [
+                "q2"
+            ],
+            "target_qubit": [
+                "q3"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx34",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q3",
+                "q4"
+            ],
+            "control_qubit": [
+                "q3"
+            ],
+            "target_qubit": [
+                "q4"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx45",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q4",
+                "q5"
+            ],
+            "control_qubit": [
+                "q4"
+            ],
+            "target_qubit": [
+                "q5"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx56",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q5",
+                "q6"
+            ],
+            "control_qubit": [
+                "q5"
+            ],
+            "target_qubit": [
+                "q6"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx67",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q6",
+                "q7"
+            ],
+            "control_qubit": [
+                "q6"
+            ],
+            "target_qubit": [
+                "q7"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "cx78",
+            "type": "Controlled-NOT",
+            "qubit_targets": [
+                "q7",
+                "q8"
+            ],
+            "control_qubit": [
+                "q7"
+            ],
+            "target_qubit": [
+                "q8"
+            ],
+            "parameters": {}
+        },
+        {
+            "id": "m0",
+            "type": "Measurement",
+            "qubit_targets": [
+                "q0",
+                "q1",
+                "q2",
+                "q3",
+                "q4",
+                "q5",
+                "q6",
+                "q7",
+                "q8"
+            ],
+            "classical_output_register": [
+                "r0"
+            ]
+        }
+    ],
+    "connections": [
+        {
+            "source": "h0",
+            "source_port": "out",
+            "target": "cx01",
+            "target_port": "in"
+        },
+        {
+            "source": "cx01",
+            "source_port": "out",
+            "target": "cx12",
+            "target_port": "in"
+        },
+        {
+            "source": "cx12",
+            "source_port": "out",
+            "target": "cx23",
+            "target_port": "in"
+        },
+        {
+            "source": "cx23",
+            "source_port": "out",
+            "target": "cx34",
+            "target_port": "in"
+        },
+        {
+            "source": "cx34",
+            "source_port": "out",
+            "target": "cx45",
+            "target_port": "in"
+        },
+        {
+            "source": "cx45",
+            "source_port": "out",
+            "target": "cx56",
+            "target_port": "in"
+        },
+        {
+            "source": "cx56",
+            "source_port": "out",
+            "target": "cx67",
+            "target_port": "in"
+        },
+        {
+            "source": "cx67",
+            "source_port": "out",
+            "target": "cx78",
+            "target_port": "in"
+        },
+        {
+            "source": "cx78",
+            "source_port": "out",
+            "target": "m0",
+            "target_port": "in"
+        }
+    ]
+}

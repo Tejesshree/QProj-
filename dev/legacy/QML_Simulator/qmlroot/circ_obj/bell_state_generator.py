@@ -1,0 +1,16 @@
+from qmlroot.CircuitObject import CircuitObject
+
+circuit = CircuitObject('Bell State Creator')
+circuit.qubits.append({'id': 'q0', 'index': 0})
+circuit.qubits.append({'id': 'q1', 'index': 1})
+circuit.classical_registers.append({'id': 'r0', 'index': 0})
+circuit.classical_registers.append({'id': 'r1', 'index': 1})
+circuit.components.append({'id': 'c1', 'type': 'Hadamard', 'qubit_targets': ['q0'], 'parameters': {}})
+circuit.components.append({'id': 'c2', 'type': 'Controlled-NOT', 'qubit_targets': ['q0', 'q1'], 'control_qubit': ['q0'], 'target_qubit': ['q1'], 'parameters': {}})
+circuit.components.append({'id': 'c3', 'type': 'Measurement', 'qubit_targets': ['q0', 'q1'], 'classical_output_register': ['r0']})
+circuit.connections.append({'source': 'c1', 'source_port': 'out', 'target': 'c2', 'target_port': 'in'})
+circuit.connections.append({'source': 'c2', 'source_port': 'out', 'target': 'c3', 'target_port': 'in'})
+base_name = circuit.baseName()
+circuit.drawCustom(f"qmlroot/png_dir/{base_name}_dag.png")
+oq3 = circuit.toQASM3()
+#print(oq3)

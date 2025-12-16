@@ -1,0 +1,87 @@
+{
+    "circuit_name": "10-Qubit W State Creator",
+    "qubits": [
+      { "id": "q0", "index": 0 }, { "id": "q1", "index": 1 }, { "id": "q2", "index": 2 },
+      { "id": "q3", "index": 3 }, { "id": "q4", "index": 4 }, { "id": "q5", "index": 5 },
+      { "id": "q6", "index": 6 }, { "id": "q7", "index": 7 }, { "id": "q8", "index": 8 },
+      { "id": "q9", "index": 9 }
+    ],
+    "classical_registers": [
+      { "id": "r0", "index": 0 }, { "id": "r1", "index": 1 }, { "id": "r2", "index": 2 },
+      { "id": "r3", "index": 3 }, { "id": "r4", "index": 4 }, { "id": "r5", "index": 5 },
+      { "id": "r6", "index": 6 }, { "id": "r7", "index": 7 }, { "id": "r8", "index": 8 },
+      { "id": "r9", "index": 9 }
+    ],
+    "components": [
+      { "id": "init", "type": "Hadamard", "qubit_targets": ["q0"], "parameters": {} },
+      
+      { "id": "block1", "type": "Controlled-RY", "qubit_targets": ["q0", "q1"], "control_qubit": ["q0"], "target_qubit": ["q1"], "parameters": { "theta": 2.0344439357957027 } },
+      { "id": "cnot1", "type": "Controlled-NOT", "qubit_targets": ["q1", "q0"], "control_qubit": ["q1"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block2", "type": "Controlled-RY", "qubit_targets": ["q0", "q2"], "control_qubit": ["q0"], "target_qubit": ["q2"], "parameters": { "theta": 1.8234765819369754 } },
+      { "id": "cnot2", "type": "Controlled-NOT", "qubit_targets": ["q2", "q0"], "control_qubit": ["q2"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block3", "type": "Controlled-RY", "qubit_targets": ["q0", "q3"], "control_qubit": ["q0"], "target_qubit": ["q3"], "parameters": { "theta": 1.6709637479564563 } },
+      { "id": "cnot3", "type": "Controlled-NOT", "qubit_targets": ["q3", "q0"], "control_qubit": ["q3"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block4", "type": "Controlled-RY", "qubit_targets": ["q0", "q4"], "control_qubit": ["q0"], "target_qubit": ["q4"], "parameters": { "theta": 1.5490606199531041 } },
+      { "id": "cnot4", "type": "Controlled-NOT", "qubit_targets": ["q4", "q0"], "control_qubit": ["q4"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block5", "type": "Controlled-RY", "qubit_targets": ["q0", "q5"], "control_qubit": ["q0"], "target_qubit": ["q5"], "parameters": { "theta": 1.446441332248135 } },
+      { "id": "cnot5", "type": "Controlled-NOT", "qubit_targets": ["q5", "q0"], "control_qubit": ["q5"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block6", "type": "Controlled-RY", "qubit_targets": ["q0", "q6"], "control_qubit": ["q0"], "target_qubit": ["q6"], "parameters": { "theta": 1.357207615495216 } },
+      { "id": "cnot6", "type": "Controlled-NOT", "qubit_targets": ["q6", "q0"], "control_qubit": ["q6"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block7", "type": "Controlled-RY", "qubit_targets": ["q0", "q7"], "control_qubit": ["q0"], "target_qubit": ["q7"], "parameters": { "theta": 1.2779537677261268 } },
+      { "id": "cnot7", "type": "Controlled-NOT", "qubit_targets": ["q7", "q0"], "control_qubit": ["q7"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block8", "type": "Controlled-RY", "qubit_targets": ["q0", "q8"], "control_qubit": ["q0"], "target_qubit": ["q8"], "parameters": { "theta": 1.206354744415523 } },
+      { "id": "cnot8", "type": "Controlled-NOT", "qubit_targets": ["q8", "q0"], "control_qubit": ["q8"], "target_qubit": ["q0"], "parameters": {} },
+      
+      { "id": "block9", "type": "Controlled-RY", "qubit_targets": ["q0", "q9"], "control_qubit": ["q0"], "target_qubit": ["q9"], "parameters": { "theta": 1.1408154967240532 } },
+      { "id": "cnot9", "type": "Controlled-NOT", "qubit_targets": ["q9", "q0"], "control_qubit": ["q9"], "target_qubit": ["q0"], "parameters": {} },
+  
+      { "id": "m0", "type": "Measurement", "qubit_targets": ["q0"], "classical_output_register": ["r0"] },
+      { "id": "m1", "type": "Measurement", "qubit_targets": ["q1"], "classical_output_register": ["r1"] },
+      { "id": "m2", "type": "Measurement", "qubit_targets": ["q2"], "classical_output_register": ["r2"] },
+      { "id": "m3", "type": "Measurement", "qubit_targets": ["q3"], "classical_output_register": ["r3"] },
+      { "id": "m4", "type": "Measurement", "qubit_targets": ["q4"], "classical_output_register": ["r4"] },
+      { "id": "m5", "type": "Measurement", "qubit_targets": ["q5"], "classical_output_register": ["r5"] },
+      { "id": "m6", "type": "Measurement", "qubit_targets": ["q6"], "classical_output_register": ["r6"] },
+      { "id": "m7", "type": "Measurement", "qubit_targets": ["q7"], "classical_output_register": ["r7"] },
+      { "id": "m8", "type": "Measurement", "qubit_targets": ["q8"], "classical_output_register": ["r8"] },
+      { "id": "m9", "type": "Measurement", "qubit_targets": ["q9"], "classical_output_register": ["r9"] }
+    ],
+    "connections": [
+      { "source": "init", "source_port": "out", "target": "block1", "target_port": "in" },
+      { "source": "block1", "source_port": "out", "target": "cnot1", "target_port": "in" },
+      { "source": "cnot1", "source_port": "out", "target": "block2", "target_port": "in" },
+      { "source": "block2", "source_port": "out", "target": "cnot2", "target_port": "in" },
+      { "source": "cnot2", "source_port": "out", "target": "block3", "target_port": "in" },
+      { "source": "block3", "source_port": "out", "target": "cnot3", "target_port": "in" },
+      { "source": "cnot3", "source_port": "out", "target": "block4", "target_port": "in" },
+      { "source": "block4", "source_port": "out", "target": "cnot4", "target_port": "in" },
+      { "source": "cnot4", "source_port": "out", "target": "block5", "target_port": "in" },
+      { "source": "block5", "source_port": "out", "target": "cnot5", "target_port": "in" },
+      { "source": "cnot5", "source_port": "out", "target": "block6", "target_port": "in" },
+      { "source": "block6", "source_port": "out", "target": "cnot6", "target_port": "in" },
+      { "source": "cnot6", "source_port": "out", "target": "block7", "target_port": "in" },
+      { "source": "block7", "source_port": "out", "target": "cnot7", "target_port": "in" },
+      { "source": "cnot7", "source_port": "out", "target": "block8", "target_port": "in" },
+      { "source": "block8", "source_port": "out", "target": "cnot8", "target_port": "in" },
+      { "source": "cnot8", "source_port": "out", "target": "block9", "target_port": "in" },
+      { "source": "block9", "source_port": "out", "target": "cnot9", "target_port": "in" },
+      
+      { "source": "cnot9", "source_port": "out", "target": "m0", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m1", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m2", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m3", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m4", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m5", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m6", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m7", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m8", "target_port": "in" },
+      { "source": "cnot9", "source_port": "out", "target": "m9", "target_port": "in" }
+    ]
+  }

@@ -1,0 +1,22 @@
+{
+  "dataset": {
+    "source": "csv",
+    "filename": "unknown",
+    "csv_path": null,
+    "feature_columns": null,
+    "label_column": null,
+    "preprocessing": null
+  },
+  "model": {
+    "fm_type": "zz_feature_map",
+    "ansatz_type": "real_amp_ansatz",
+    "layers": 2,
+    "entanglement": "linear"
+  },
+  "training": {
+    "optimizer": "spsa",
+    "epochs": 3,
+    "lr": 0.1,
+    "epsilon": 0.05
+  }
+}

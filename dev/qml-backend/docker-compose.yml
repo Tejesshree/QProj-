@@ -1,0 +1,62 @@
+version: '3.8'
+
+services:
+  # MongoDB Service
+  mongodb:
+    image: mongo:7.0
+    container_name: qml_mongodb
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: qml_simulator
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+    networks:
+      - qml_network
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/test --quiet
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 40s
+    restart: unless-stopped
+
+  # MongoDB Express (optional web UI)
+  mongo-express:
+    image: mongo-express:1.0.0
+    container_name: qml_mongo_express
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://mongodb:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - qml_network
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+    driver: local
+  mongodb_config:
+    driver: local
+
+networks:
+  qml_network:
+    driver: bridge
+
+# Usage:
+# docker-compose up -d          # Start services
+# docker-compose down           # Stop services
+# docker-compose logs -f        # View logs
+# 
+# Access MongoDB:
+#   - Connection string: mongodb://localhost:27017
+#   - Mongo Express UI: http://localhost:8081
+#
+# To connect from FastAPI backend, use:
+#   MONGODB_URI=mongodb://mongodb:27017  (if backend is in Docker)
+#   MONGODB_URI=mongodb://localhost:27017 (if backend is on host)
